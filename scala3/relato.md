@@ -334,6 +334,15 @@ sbt "runMain concorrencia.BarbeiroDorminhoco"
 
 O terminal mostra a chegada dos clientes, os que conseguem aguardar, os atendimentos realizados e os clientes que vão embora quando não há cadeiras disponíveis. Ao final, o barbeiro encerra o expediente.
 
+## Vídeos de demonstração
+
+As gravações de execução dos programas estão disponíveis no YouTube:
+
+1. [Assistir à demonstração 1](https://youtu.be/9B6iyij0q30?is=j91Vde7UIW5AFcn3)
+2. [Assistir à demonstração 2](https://youtu.be/g5a_MXNy5X4?is=7EW6Qv8RSViXKSO8)
+3. [Assistir à demonstração 3](https://youtu.be/ATrfTXgRNqA?is=aHnsolKOze1rlop9)
+4. [Assistir à demonstração 4](https://youtu.be/pWEFOVZ42LA?is=gnmzVXS29DYVQbGk)
+
 ## Considerações finais
 
 A implementação dos quatro problemas permitiu praticar diferentes mecanismos de sincronização e coordenação entre threads em Scala 3. O Jantar dos Filósofos utiliza locks para controlar recursos compartilhados; o Produtor-Consumidor utiliza uma fila bloqueante para coordenar a troca de itens; Leitores e Escritores utilizam semáforos para permitir leituras simultâneas e escrita exclusiva; e o Barbeiro Dorminhoco combina fila, semáforos e sinalização individual de atendimento.
