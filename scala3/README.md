@@ -32,6 +32,15 @@ sbt "runMain concorrencia.BarbeiroDorminhoco"
 
 A ordem das mensagens pode variar entre execuções, pois as threads concorrem pelo processador e pelos recursos compartilhados.
 
+## Vídeos de demonstração
+
+As gravações de execução dos programas estão disponíveis no YouTube:
+
+1. [Assistir à demonstração 1](https://youtu.be/9B6iyij0q30?is=j91Vde7UIW5AFcn3)
+2. [Assistir à demonstração 2](https://youtu.be/g5a_MXNy5X4?is=7EW6Qv8RSViXKSO8)
+3. [Assistir à demonstração 3](https://youtu.be/ATrfTXgRNqA?is=aHnsolKOze1rlop9)
+4. [Assistir à demonstração 4](https://youtu.be/pWEFOVZ42LA?is=gnmzVXS29DYVQbGk)
+
 ## Considerações finais
 
 Os quatro problemas demonstram diferentes formas de coordenar threads e recursos compartilhados. Para a explicação detalhada, os códigos completos e os comandos de execução de cada solução, consulte o [relato da atividade](relato.md).
