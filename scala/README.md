@@ -22,4 +22,4 @@
 
 | Linguagem | Time | Repositório |
 | --- | --- | --- |
-|  | [Caio Arthur Cardozo Da Silva](https://github.com/Caioxx08/) | [2026-2-Bimestre-2-Avaliacao-2](https://github.com/Caioxx08/2026-2-Bimestre-2-Avaliacao-2) |
+|  | [Caio Arthur Cardozo Da Silva](https://github.com/Caioxx08/)<br>Loíde Barros Fragoso | [2026-2-Bimestre-2-Avaliacao-2](https://github.com/Caioxx08/2026-2-Bimestre-2-Avaliacao-2) |
