@@ -136,3 +136,18 @@ Qual parte desse código você gostaria de destrinchar primeiro — como funcion
 | --------- | ---- | ----------- |
 | C++       | Artur Lima Melo<br>Arthur Vinicius Barreto Demetrio<br>Caio Lucas Alves de Oliveira            | [github](https://github.com/ArturLimaMelo/2026-2-Bimestre-1-Atividade-3) |
 | Elixir    | Fábio Hudson Gomes de Souza (composição da equipe a confirmar) | [github](https://github.com/hudy1717/2026-2-Bimestre-2-Avaliacao-2) |
+
+
+---
+
+## 4. Implementação em Scala 3
+
+A implementação em equipe em Scala 3 está organizada na pasta [`scala/`](./scala/), com configuração do sbt, relatório e quatro programas independentes.
+
+- [Relatório e instruções de execução](./scala/README.md)
+- [Jantar dos filósofos](./scala/src/main/scala/JantarFilosofos.scala)
+- [Produtor-consumidor](./scala/src/main/scala/ProdutorConsumidor.scala)
+- [Leitores e escritores](./scala/src/main/scala/LeitorEscritor.scala)
+- [Barbeiro dorminhoco](./scala/src/main/scala/BarbeiroDorminhoco.scala)
+
+**Integrantes:** Caio Arthur Cardozo Da Silva e Loíde Barros Fragoso.
