@@ -78,7 +78,7 @@ object JantarFilosofos:
 
 ### Como executar
 
-Na pasta `scala3`, execute:
+Na pasta `scala`, execute:
 
 ```bash
 sbt "runMain concorrencia.JantarFilosofos"
@@ -143,7 +143,7 @@ object ProdutorConsumidor:
 
 ### Como executar
 
-Na pasta `scala3`, execute:
+Na pasta `scala`, execute:
 
 ```bash
 sbt "runMain concorrencia.ProdutorConsumidor"
@@ -228,7 +228,7 @@ object LeitorEscritor:
 
 ### Como executar
 
-Na pasta `scala3`, execute:
+Na pasta `scala`, execute:
 
 ```bash
 sbt "runMain concorrencia.LeitorEscritor"
@@ -326,7 +326,7 @@ object BarbeiroDorminhoco:
 
 ### Como executar
 
-Na pasta `scala3`, execute:
+Na pasta `scala`, execute:
 
 ```bash
 sbt "runMain concorrencia.BarbeiroDorminhoco"
@@ -351,4 +351,4 @@ Os exemplos demonstram que a concorrência exige atenção ao compartilhamento d
 
 ## Estrutura dos arquivos
 
-Os códigos-fonte apresentados neste relato também estão organizados individualmente na pasta `src/main/scala/concorrencia`. Para executar os programas, é necessário estar na pasta `scala3` e utilizar os comandos indicados em cada seção.
+Os códigos-fonte apresentados neste relato também estão organizados individualmente na pasta `src/main/scala`. Para executar os programas, é necessário estar na pasta `scala` e utilizar os comandos indicados em cada seção.
