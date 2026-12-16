@@ -1,6 +1,6 @@
 # Relato — Atividade 2.2: Problemas clássicos de concorrência
 
-**Aluno:** Caio Arthur Cardozo Da Silva  
+**Integrantes:** Caio Arthur Cardozo Da Silva e Loíde Barros Fragoso  
 **Linguagem:** Scala 3  
 **Versões utilizadas:** Scala 3.3.6 e sbt 1.10.7
 
