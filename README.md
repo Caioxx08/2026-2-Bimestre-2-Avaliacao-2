@@ -142,12 +142,12 @@ Qual parte desse código você gostaria de destrinchar primeiro — como funcion
 
 ## 4. Implementação em Scala 3
 
-A implementação individual em Scala 3 está organizada na pasta [`scala3/`](./scala3/), com configuração do sbt, relatório e quatro programas independentes.
+A implementação em equipe em Scala 3 está organizada na pasta [`scala/`](./scala/), com configuração do sbt, relatório e quatro programas independentes.
 
-- [Relatório e instruções de execução](./scala3/README.md)
-- [Jantar dos filósofos](./scala3/src/main/scala/concorrencia/JantarFilosofos.scala)
-- [Produtor-consumidor](./scala3/src/main/scala/concorrencia/ProdutorConsumidor.scala)
-- [Leitores e escritores](./scala3/src/main/scala/concorrencia/LeitorEscritor.scala)
-- [Barbeiro dorminhoco](./scala3/src/main/scala/concorrencia/BarbeiroDorminhoco.scala)
+- [Relatório e instruções de execução](./scala/README.md)
+- [Jantar dos filósofos](./scala/src/main/scala/JantarFilosofos.scala)
+- [Produtor-consumidor](./scala/src/main/scala/ProdutorConsumidor.scala)
+- [Leitores e escritores](./scala/src/main/scala/LeitorEscritor.scala)
+- [Barbeiro dorminhoco](./scala/src/main/scala/BarbeiroDorminhoco.scala)
 
-**Aluno:** Caio Arthur Cardozo Da Silva.
+**Integrantes:** Caio Arthur Cardozo Da Silva e Loíde Barros Fragoso.
