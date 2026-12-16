@@ -16,7 +16,7 @@ object BarbeiroDorminhoco:
   def main(args: Array[String]): Unit =
     println("=== Problema do Barbeiro Dorminhoco ===")
 
-    val barbeiro = new Thread(() =>
+    val barbeiro = new Thread(() => {
       var trabalhando = true
       while trabalhando do
         // Sem clientes, acquire bloqueia a thread: o barbeiro "dorme".
@@ -36,7 +36,7 @@ object BarbeiroDorminhoco:
           cliente.atendimentoConcluido.countDown()
 
       println("Barbeiro encerrou o expediente.")
-    , "Barbeiro")
+    }, "Barbeiro")
 
     def chegada(id: Int): Unit =
       val cliente = Cliente(id, new CountDownLatch(1))
@@ -55,10 +55,10 @@ object BarbeiroDorminhoco:
     barbeiro.start()
 
     val clientes = (1 to quantidadeClientes).map { id =>
-      new Thread(() =>
+      new Thread(() => {
         Thread.sleep(id * 35L)
         chegada(id)
-      , s"Cliente-$id")
+      }, s"Cliente-$id")
     }
 
     clientes.foreach(_.start())
