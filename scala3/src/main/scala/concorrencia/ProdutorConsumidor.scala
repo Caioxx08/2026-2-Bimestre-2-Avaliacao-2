@@ -11,7 +11,7 @@ object ProdutorConsumidor:
   def main(args: Array[String]): Unit =
     println("=== Problema do Produtor-Consumidor ===")
 
-    val produtor = new Thread(() =>
+    val produtor = new Thread(() => {
       for item <- 1 to quantidadeItens do
         Thread.sleep(100)
         fila.put(item) // Aguarda se o buffer estiver cheio.
@@ -19,9 +19,9 @@ object ProdutorConsumidor:
 
       fila.put(encerramento)
       println("Produtor encerrou a produção.")
-    , "Produtor")
+    }, "Produtor")
 
-    val consumidor = new Thread(() =>
+    val consumidor = new Thread(() => {
       var continuar = true
       while continuar do
         val item = fila.take() // Aguarda se o buffer estiver vazio.
@@ -33,7 +33,7 @@ object ProdutorConsumidor:
           Thread.sleep(180)
 
       println("Consumidor encerrou o consumo.")
-    , "Consumidor")
+    }, "Consumidor")
 
     produtor.start()
     consumidor.start()
