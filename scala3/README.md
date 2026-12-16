@@ -5,12 +5,11 @@
 - **Público-alvo**: estudantes da disciplina de **Sistemas Operacionais** do curso de [TADS](https://diatinf.ifrn.edu.br/cursos/tecnologia-em-analise-e-desenvolvimento-de-sistemas/) na [DIATINF](https://diatinf.ifrn.edu.br/).
 - **Professor**: [L. A. Minora](https://github.com/leonardo-minora/).
 - **Aluno**: Caio Arthur Cardozo Da Silva.
-- **Linguagem**: Scala 3.
-- **Objetivo geral**: implementar soluções para os problemas clássicos de concorrência — Jantar dos Filósofos, Produtor-Consumidor, Leitores e Escritores e Barbeiro Dorminhoco — utilizando threads e mecanismos de sincronização.
+- **Linguagem**: Scala 
 
 ---
 
-## Exemplo em Scala 3
+## Exemplo em Scala 
 
 ### Jantar dos filósofos
 
@@ -45,4 +44,4 @@ Para consultar os códigos-fonte completos, as explicações detalhadas e os com
 
 | Linguagem | Integrante | Repositório |
 | --- | --- | --- |
-| Scala 3 | [Caio Arthur Cardozo Da Silva](https://github.com/Caioxx08/) | [2026-2-Bimestre-2-Avaliacao-2](https://github.com/Caioxx08/2026-2-Bimestre-2-Avaliacao-2) |
+| Scala | [Caio Arthur Cardozo Da Silva](https://github.com/Caioxx08/) | [2026-2-Bimestre-2-Avaliacao-2](https://github.com/Caioxx08/2026-2-Bimestre-2-Avaliacao-2) |
