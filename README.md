@@ -132,21 +132,37 @@ Qual parte desse código você gostaria de destrinchar primeiro — como funcion
 
 | Linguagem | Time | Repositório |
 | --------- | ---- | ----------- |
-| C++       | Artur Lima Melo<br>Arthur Vinicius Barreto Demetrio<br>Caio Lucas Alves de Oliveira            | [github](https://github.com/ArturLimaMelo/2026-2-Bimestre-1-Atividade-3) |
-| Elixir    | Fábio Hudson Gomes de Souza (composição da equipe a confirmar) | [github](https://github.com/hudy1717/2026-2-Bimestre-2-Avaliacao-2) |
-| Scala     | Caio Arthur Cardozo Da Silva<br>Loíde Barros Fragoso | [github](https://github.com/Caioxx08/2026-2-Bimestre-2-Avaliacao-2/tree/scala3-implementacao/scala) |
+| C#         | Paulo Cesar Moreira da Silva <br> Pedro Messias Dias Neto                                    | [github](https://github.com/diasmessias-design/2026-2-Bimestre-2-Avaliacao-2) |
+| C++        | Artur Lima Melo<br>Arthur Vinicius Barreto Demetrio<br>Caio Lucas Alves de Oliveira          | [github](https://github.com/ArturLimaMelo/2026-2-Bimestre-2-Avaliacao-2) |
+| Clojure    | Geovanna Negreiros de Araújo<br>Haama Kethelen Souza Reis<br>Lucas Natanael de Andrade Mota  | [github](https://github.com/geovanna193/2026-2-Bimestre-2-Avaliacao-2) |
+| Elixir     | Fábio Hudson Gomes de Souza<br>Daniel Araujo Azevedo<br>Rafael Duarte da Silva de Brito      | [github](https://github.com/hudy1717/2026-2-Bimestre-2-Avaliacao-2) |
+| F#         | João Ricardo<br>Arthur Aquino<br>Bruno Italo                                                 | [github](https://github.com/joao-rick/fsharp-concorrencia.git) |
+| Go         | Rio Ribeiro<br>Wheverton Filho                                                               | [github](https://github.com/rioribeiro/2026-2-Bimestre-2-Avaliacao-2/tree/main) |
+| Java       | Guilherme da Silva Cruz<br>José Vine Nunes Martins Araújo<br>Maria Clara Batista Viana Silva | [github](https://github.com/vianabatista04/2026-2-Bimestre-2-Avaliacao-2) |
+| Kotlin     | Ana Letícia Vidal de Oliveira<br>Iago Vinícius Souza de Sales<br>Valentine Varela            | [github](https://github.com/oliveiravidal-blip/2026-2-Bimestre-2-Avaliacao-2) |
+| Lua        | Andre Medeiros Silva<br>[Denju Gabriel da Silva Lira](https://github.com/DenjuGabrieldSL)    | [github](https://github.com/DenjuGabrieldSL/2026-2-Bimestre-2-Avaliacao-2) |
+| Rust       | [Julia Rafaelly Siqueira de Lima](https://github.com/JuliaRafaellySdL/)<br>[Lidia Rebeka da Silva Fernandes](https://github.com/rebekafernandes-cyber/)<br>[Lyonara da Silva Camelo](https://github.com/Lyonara/2026-2-Bimestre-1-Atividade-2) | [github](https://github.com/JuliaRafaellySdL/2026-2-Bimestre-2-Avaliacao-2.git) |
+| Scala      | [Caio Arthur Cardozo Da Silva](https://github.com/Caioxx08/)<br>Loíde Barros Fragoso         | [github](https://github.com/Caioxx08/2026-2-Bimestre-2-Avaliacao-2) | 
+| Typescript | [Arkângelo Maycon](https://github.com/ArkMaycon00)<br>[Jadson De Medeiros](https://github.com/jadson231)<br>[Luiz Rodrigues](https://github.com/RodriguesSilver) | [github](https://github.com/ArkMaycon00/2026-2-Bimestre-2-Avaliacao-2) | 
+| ZIG        | Adriel Lucas Vasconcelos                                                                     | [github](https://github.com/QWERT12345Xeno/sistemas-operacionais-atividades/tree/main/atividade-5) |
 
 
----
 
-## 4. Implementação em Scala 3
+4. Implementação em Scala 3
+A implementação em equipe em Scala 3 está organizada na pasta scala/, com configuração do sbt, relatório e quatro programas independentes.
 
-A implementação em equipe em Scala 3 está organizada na pasta [`scala/`](./scala/), com configuração do sbt, relatório e quatro programas independentes.
 
-- [Relatório e instruções de execução](./scala/README.md)
-- [Jantar dos filósofos](./scala/src/main/scala/JantarFilosofos.scala)
-- [Produtor-consumidor](./scala/src/main/scala/ProdutorConsumidor.scala)
-- [Leitores e escritores](./scala/src/main/scala/LeitorEscritor.scala)
-- [Barbeiro dorminhoco](./scala/src/main/scala/BarbeiroDorminhoco.scala)
 
-**Integrantes:** Caio Arthur Cardozo Da Silva e Loíde Barros Fragoso.
+Relatório e instruções de execução
+
+Jantar dos filósofos
+
+Produtor-consumidor
+
+Leitores e escritores
+
+Barbeiro dorminhoco
+
+
+Integrantes: Caio Arthur Cardozo Da Silva e Loíde Barros Fragoso.
+
