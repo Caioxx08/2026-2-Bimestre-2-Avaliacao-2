@@ -134,6 +134,8 @@ Qual parte desse código você gostaria de destrinchar primeiro — como funcion
 
 | Linguagem | Time | Repositório |
 | --------- | ---- | ----------- |
-| C++       | Artur Lima Melo<br>Arthur Vinicius Barreto Demetrio<br>Caio Lucas Alves de Oliveira            | [github](https://github.com/ArturLimaMelo/2026-2-Bimestre-1-Atividade-3) |
-| Elixir    | Fábio Hudson Gomes de Souza (composição da equipe a confirmar) | [github](https://github.com/hudy1717/2026-2-Bimestre-2-Avaliacao-2) |
-| C# | Paulo Cesar Moreira da Silva <br> Pedro Messias Dias Neto | [github](https://github.com/diasmessias-design/2026-2-Bimestre-2-Avaliacao-2) |
+| C#        | Paulo Cesar Moreira da Silva <br> Pedro Messias Dias Neto                               | [github](https://github.com/diasmessias-design/2026-2-Bimestre-2-Avaliacao-2) |
+| C++       | Artur Lima Melo<br>Arthur Vinicius Barreto Demetrio<br>Caio Lucas Alves de Oliveira     | [github](https://github.com/ArturLimaMelo/2026-2-Bimestre-1-Atividade-3) |
+| Elixir    | Fábio Hudson Gomes de Souza<br>Daniel Araujo Azevedo<br>Rafael Duarte da Silva de Brito | [github](https://github.com/hudy1717/2026-2-Bimestre-2-Avaliacao-2) |
+| F#        | João Ricardo<br>Arthur Aquino<br>Bruno Italo                                            | [github](https://github.com/joao-rick/fsharp-concorrencia.git) |
+| Kotlin    | Ana Letícia Vidal de Oliveira<br>Iago Vinícius Souza de Sales<br>Valentine Varela       | [github](https://github.com/oliveiravidal-blip/2026-2-Bimestre-2-Avaliacao-2) |
