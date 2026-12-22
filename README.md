@@ -104,7 +104,6 @@ for t in threads_clientes:
 
 time.sleep(2.5)
 print("Simulação encerrada.")
-
 ```
 
 #### 2.4.2. Explicação Passo a Passo (Para Quem Está Começando)
@@ -116,7 +115,6 @@ Se você ainda não tem intimidade com programação concorrente, foque nestes q
 * **O que fazem `.acquire()` e `.release()` nos semáforos?**
 * `.acquire()` ("adquirir"): se o contador do semáforo for maior que `0`, ele diminui `1` e segue; se for `0`, **a thread pausa (dorme)** até alguém fazer `.release()`.
 * `.release()` ("liberar"): aumenta o contador do semáforo em `1` e **acorda** uma thread que esteja esperando nele, se houver.
-
 
 * **Por que `time.sleep(...)` fica FORA do `with mutex:`?** O `time.sleep` simula o tempo de cortar cabelo. Se ficasse dentro do `mutex`, ninguém mais conseguiria nem verificar se há vaga na sala de espera enquanto o corte acontece.
 
@@ -136,6 +134,7 @@ Qual parte desse código você gostaria de destrinchar primeiro — como funcion
 | --------- | ---- | ----------- |
 | C++       | Artur Lima Melo<br>Arthur Vinicius Barreto Demetrio<br>Caio Lucas Alves de Oliveira            | [github](https://github.com/ArturLimaMelo/2026-2-Bimestre-1-Atividade-3) |
 | Elixir    | Fábio Hudson Gomes de Souza (composição da equipe a confirmar) | [github](https://github.com/hudy1717/2026-2-Bimestre-2-Avaliacao-2) |
+| Scala     | Caio Arthur Cardozo Da Silva<br>Loíde Barros Fragoso | [github](https://github.com/Caioxx08/2026-2-Bimestre-2-Avaliacao-2/tree/scala3-implementacao/scala) |
 
 
 ---
